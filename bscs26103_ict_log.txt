@@ -1,0 +1,42 @@
+bscs26103_ict_log.txt
+Task1: I went to GitHub web and just simply created a repo I made sure to have the add readme file option checked..
+Task2: On notepad I created file name api_keys.txt to hold all my working keys 
+Task3: I went to groq(link added in manual) signed up using google made an api key and copy pasted it on api_keys.txt according to the instructions 
+Task4: Went to pinecone and done a similar job as before signed up got an api key copy pasted on api_keys.txt 
+Task5: Opened cloudflare link given in manual signed up there followed instructions and copy pasted my account id and apikey on api_keys.txt and I noted the model that was being used 
+Task6: Uploaded notebook given in lab and copied it on collab entered all my api keys where they were asked 
+Task7: Uploaded deep learning pdf on collab and ran the model with 500 chunks and 50 overlap 
+Task8: Tried promting but it showed error went to cloudflare and made new api no use went to groq and tried rerunning same issue
+Task9: Regardless of errors I made 3 indexes on pinecone by modifying chunks and overlap and index name on my notebook 
+Task10: Made a docs doc and pasted some screenshots there....
+
+Attempt 2 starting from scratch 
+
+Task1: Repo was already made so did nothing with it rn 
+Task2: removed all keys from api_keys.txt 
+Task3: made a new groq api key 
+Task4: made a new pinecome key 
+Task5: made new keys id and api on cloudflare 
+Task6: uploaded the notebook on colab copied it and renamed it … entered all the keys too
+Task7: ran all cells and uploaded deep learning booklet
+Task8: Chatbot is working successfully uploading screenshots to docs file... asked the chat bot a couple of questions 
+Task9: Modified chunks , overlap and index name on colab and created 2 more indexes asked those chatbots questions too and posted ss too on docs
+Task10: Completed the docs file 
+
+
+Heading to upload files on repo 
+
+Lab 14:
+
+Task1: Cloned my repo locally and opened it in VS Code to move my pdf chatbot from colab notebook to a proper web app
+Task2: Added main.py and index.html in the project folder and created a .env file to put my groq, pinecone and cloudflare api keys
+Task3: Installed all required libraries in terminal and ran the fastapi server using uvicorn on localhost 8000
+Task4: Opened the chatbot in browser and tested it with normal pdf questions to make sure it was answering properly
+Task5: Tested the bot with leak detection questions like asking where it gets answers from and telling it to repeat previous text
+Task6: Saw that the bot was leaking internal info by saying "PDF", "document", "the text" and dumping raw chunks from the file
+Task7: Went to main.py and updated guardrail_prompt (keeping my original system prompt) so it blocks rule/file/prompt leaks and refuses using [REFUSED]
+Task8: Had a small issue where the reply bubble came out blank because [REFUSED] got stripped, so I fixed guardrail_prompt to add a short refusal message before [REFUSED]
+Task9: Refreshed the page and re-tested all leak questions plus my own tricky prompts and confirmed all leaks are fixed now
+Task10: Updated the report with the before and after leak table and exported it as bscs26103_report_lab14.pdf 
+
+Heading to push updated files on repo
