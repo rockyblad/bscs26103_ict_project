@@ -40,3 +40,17 @@ Task9: Refreshed the page and re-tested all leak questions plus my own tricky pr
 Task10: Updated the report with the before and after leak table and exported it as bscs26103_report_lab14.pdf 
 
 Heading to push updated files on repo
+
+
+lab 15 
+
+added antigravity to vs code ... prompted antigravity as mentioned in the manual to append html css js and main file 
+committed these files on git repo 
+made vercel account and linked it with gtihub accout
+deployed my project their and imported my env file 
+tested my vercel site and bot 
+
+prompts i gave antigravity:
+1:in the public folder ... create a clean black and red themed frontend .. make it intellectual looking ... keep changes of index.html , style.css , script.js separate and you must not change any backend files
+2:there 3 endpoints rn and the site looks broken make the minimal changes it require to fix it 
+3:i like the changes the made but add some graphics and change font and stuff to make it look creative enough 
